@@ -15,3 +15,4 @@ The design was created on my own, no infringement upon any standing patents inte
 # Files
 '.step' - Universal CAD exchange file
 '.f3z' - Native Autodesk Fusion file
+'.stl' - Interactive model files
